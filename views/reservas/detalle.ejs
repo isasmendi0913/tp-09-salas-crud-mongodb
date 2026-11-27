@@ -1,0 +1,21 @@
+<!-- detalle de reserva -->
+<article class="detalle">
+
+  <!-- sección -->
+  <p class="etiqueta"><%= seccion %></p>
+
+  <!-- estudiante -->
+  <h1><%= reserva.estudiante %></h1>
+
+  <!-- datos -->
+  <p><strong>Email:</strong> <%= reserva.email %></p>
+  <p><strong>Sala:</strong> <%= reserva.sala %></p>
+  <p><strong>Fecha:</strong> <%= reserva.fecha %></p>
+  <p><strong>Turno:</strong> <%= reserva.turno %></p>
+  <p><strong>Personas:</strong> <%= reserva.personas %></p>
+  <p><strong>Estado:</strong> <%= reserva.estado %></p>
+
+  <!-- botón volver -->
+  <a class="boton" href="/reservas">Volver al listado</a>
+
+</article>
